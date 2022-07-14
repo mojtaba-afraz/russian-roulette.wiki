@@ -1,0 +1,1 @@
+![Gun](https://www.wealthmanagement.com/sites/wealthmanagement.com/files/gun-one-bullet-russian-roulette.jpg)
